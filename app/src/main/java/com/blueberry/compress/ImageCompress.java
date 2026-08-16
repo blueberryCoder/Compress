@@ -10,6 +10,7 @@ import android.graphics.Bitmap;
 public class ImageCompress {
 
     static {
+        System.loadLibrary("jpeg");
         System.loadLibrary("compress");
     }
 
